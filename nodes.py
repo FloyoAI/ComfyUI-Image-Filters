@@ -2387,7 +2387,6 @@ COMBINED_MAPPINGS = {
     "MaskClean":                  (MaskClean,                  "Mask (Alpha) Clean"),
     "MedianFilterImage":          (MedianFilterImage,          "Median Filter Image"),
     "MergeFramesByIndex":         (MergeFramesByIndex,         "Merge Frames By Index"),
-    "ModelTest":                  (ModelTest,                  "Model Test"),
     "NormalMapSimple":            (NormalMapSimple,            "Normal Map (Simple)"),
     "OffsetLatentImage":          (OffsetLatentImage,          "Offset Latent Image"),
     "PackVideoMask":              (PackVideoMask,              "Pack Video Mask"),
